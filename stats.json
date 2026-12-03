@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T08:43:01Z",
+  "updatedAt": "2026-12-03T13:14:05Z",
   "total": {
     "error": "not found"
   },
@@ -14,44 +14,12 @@
         "max": 1,
         "stats": [
           {
-            "day": "2026-11-25",
-            "hourly": [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
-            ],
-            "daily": 0,
-            "weekly": 7,
-            "monthly": 7
-          },
-          {
             "day": "2026-11-26",
             "hourly": [
               0,
               0,
               0,
-              1,
+              0,
               0,
               0,
               0,
@@ -73,7 +41,9 @@
               0,
               0
             ],
-            "daily": 2
+            "daily": 1,
+            "weekly": 7,
+            "monthly": 6
           },
           {
             "day": "2026-11-27",
@@ -223,10 +193,41 @@
               0,
               0
             ],
-            "daily": 0
+            "daily": 0,
+            "monthly": 1
           },
           {
             "day": "2026-12-02",
+            "hourly": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "daily": 1
+          },
+          {
+            "day": "2026-12-03",
             "hourly": [
               0,
               0,
@@ -266,7 +267,7 @@
       {
         "id": "Chrome",
         "name": "Chrome",
-        "count": 4
+        "count": 5
       },
       {
         "id": "Safari",
@@ -292,6 +293,11 @@
         "id": "Android",
         "name": "Android",
         "count": 1
+      },
+      {
+        "id": "Linux",
+        "name": "Linux",
+        "count": 1
       }
     ],
     "more": false
@@ -300,7 +306,7 @@
     "stats": [
       {
         "name": "",
-        "count": 4,
+        "count": 3,
         "ref_scheme": "o"
       },
       {
@@ -312,6 +318,12 @@
       {
         "id": "l.wl.co",
         "name": "l.wl.co",
+        "count": 1,
+        "ref_scheme": "h"
+      },
+      {
+        "id": "www.bing.com",
+        "name": "www.bing.com",
         "count": 1,
         "ref_scheme": "h"
       }
