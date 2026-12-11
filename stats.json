@@ -1,80 +1,18 @@
 {
-  "updatedAt": "2026-12-10T01:23:48Z",
+  "updatedAt": "2026-12-11T04:17:10Z",
   "total": {
     "error": "not found"
   },
   "hits": {
     "hits": [
       {
-        "count": 6,
+        "count": 7,
         "path_id": 95209403,
         "path": "/",
         "event": false,
         "title": "Sérgio Porto — Nutrição Esportiva",
         "max": 1,
         "stats": [
-          {
-            "day": "2026-12-02",
-            "hourly": [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
-            ],
-            "daily": 0,
-            "weekly": 6,
-            "monthly": 6
-          },
-          {
-            "day": "2026-12-03",
-            "hourly": [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
-            ],
-            "daily": 0
-          },
           {
             "day": "2026-12-04",
             "hourly": [
@@ -103,7 +41,9 @@
               0,
               0
             ],
-            "daily": 4
+            "daily": 4,
+            "weekly": 7,
+            "monthly": 7
           },
           {
             "day": "2026-12-05",
@@ -254,19 +194,9 @@
               0
             ],
             "daily": 0
-          }
-        ]
-      },
-      {
-        "count": 3,
-        "path_id": 133029911,
-        "path": "/?x=9",
-        "event": false,
-        "title": "Nutricionista Esportivo em Niterói | Sérgio Porto",
-        "max": 1,
-        "stats": [
+          },
           {
-            "day": "2026-12-02",
+            "day": "2026-12-10",
             "hourly": [
               0,
               0,
@@ -280,7 +210,7 @@
               0,
               0,
               0,
-              0,
+              1,
               0,
               0,
               0,
@@ -293,12 +223,10 @@
               0,
               0
             ],
-            "daily": 0,
-            "weekly": 2,
-            "monthly": 3
+            "daily": 1
           },
           {
-            "day": "2026-12-03",
+            "day": "2026-12-11",
             "hourly": [
               0,
               0,
@@ -326,7 +254,17 @@
               0
             ],
             "daily": 0
-          },
+          }
+        ]
+      },
+      {
+        "count": 3,
+        "path_id": 133029911,
+        "path": "/?x=9",
+        "event": false,
+        "title": "Nutricionista Esportivo em Niterói | Sérgio Porto",
+        "max": 1,
+        "stats": [
           {
             "day": "2026-12-04",
             "hourly": [
@@ -355,7 +293,9 @@
               0,
               0
             ],
-            "daily": 0
+            "daily": 0,
+            "weekly": 3,
+            "monthly": 3
           },
           {
             "day": "2026-12-05",
@@ -505,8 +445,67 @@
               0,
               0
             ],
-            "daily": 1,
-            "weekly": 1
+            "daily": 1
+          },
+          {
+            "day": "2026-12-10",
+            "hourly": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "daily": 0
+          },
+          {
+            "day": "2026-12-11",
+            "hourly": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "daily": 0
           }
         ]
       },
@@ -519,68 +518,6 @@
         "max": 1,
         "stats": [
           {
-            "day": "2026-12-02",
-            "hourly": [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
-            ],
-            "daily": 0,
-            "weekly": 1,
-            "monthly": 1
-          },
-          {
-            "day": "2026-12-03",
-            "hourly": [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
-            ],
-            "daily": 0
-          },
-          {
             "day": "2026-12-04",
             "hourly": [
               0,
@@ -608,7 +545,9 @@
               0,
               0
             ],
-            "daily": 1
+            "daily": 1,
+            "weekly": 1,
+            "monthly": 1
           },
           {
             "day": "2026-12-05",
@@ -759,11 +698,71 @@
               0
             ],
             "daily": 0
+          },
+          {
+            "day": "2026-12-10",
+            "hourly": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "daily": 0
+          },
+          {
+            "day": "2026-12-11",
+            "hourly": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "daily": 0
           }
         ]
       }
     ],
-    "total": 10,
+    "total": 11,
     "more": false
   },
   "browsers": {
@@ -771,12 +770,12 @@
       {
         "id": "Chrome",
         "name": "Chrome",
-        "count": 10
+        "count": 9
       },
       {
         "id": "Safari",
         "name": "Safari",
-        "count": 1
+        "count": 2
       }
     ],
     "more": false
@@ -784,14 +783,14 @@
   "systems": {
     "stats": [
       {
-        "id": "Linux",
-        "name": "Linux",
-        "count": 4
-      },
-      {
         "id": "Windows",
         "name": "Windows",
         "count": 4
+      },
+      {
+        "id": "Linux",
+        "name": "Linux",
+        "count": 3
       },
       {
         "id": "Android",
@@ -801,7 +800,7 @@
       {
         "id": "iOS",
         "name": "iOS",
-        "count": 1
+        "count": 2
       }
     ],
     "more": false
@@ -820,16 +819,16 @@
         "ref_scheme": "h"
       },
       {
+        "id": "ig",
+        "name": "ig",
+        "count": 2,
+        "ref_scheme": "c"
+      },
+      {
         "id": "Google",
         "name": "Google",
         "count": 1,
         "ref_scheme": "g"
-      },
-      {
-        "id": "ig",
-        "name": "ig",
-        "count": 1,
-        "ref_scheme": "c"
       },
       {
         "id": "www.facebook.com",
